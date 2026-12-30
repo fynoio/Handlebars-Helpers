@@ -1,6 +1,6 @@
 {
   "name": "@fyno/handlebars_helpers",
-  "version": "1.1.9",
+  "version": "1.2.0",
   "main": "index.js",
   "browser": {
     "fs": false
@@ -10,7 +10,7 @@
     "moment": "^2.29.4",
     "lodash.clonedeep": "^4.5.0",
     "unidecode": "1.1.0",
-    "node-forge": "1.4.4",
+    "node-forge": "1.5.0",
     "moment-timezone": "0.5.38",
     "google-libphonenumber": "3.2.48"
 
